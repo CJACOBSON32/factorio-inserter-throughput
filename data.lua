@@ -16,7 +16,5 @@ if settings.startup["show-base-throughput"].value then
       name = { "custom-tooltip-fields.throughput-name" },
       value = { "custom-tooltip-fields.throughput-value", util.format_throughput_string(throughput) },
     })
-
-    log(serpent.block(inserter))
   end
 end
